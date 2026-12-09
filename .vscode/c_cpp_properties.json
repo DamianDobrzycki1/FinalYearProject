@@ -8,6 +8,7 @@
         {
             "name": "PlatformIO",
             "includePath": [
+                "/workspaces/FinalYearProject/src",
                 "/workspaces/FinalYearProject/.pio/libdeps/esp32dev/PubSubClient/src",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/dio_qspi/include",
@@ -46,6 +47,7 @@
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_rom/esp32",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_common/include",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_system/include",
+                "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_system/port/soc",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_system/port/include/private",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/xtensa/esp32/include",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/xtensa/include",
@@ -116,6 +118,7 @@
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_matter/data_model_provider",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_matter_bridge",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/espressif__esp_matter/connectedhomeip/connectedhomeip/src/platform/ESP32",
+                "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/espressif__esp_matter/connectedhomeip/connectedhomeip/src/platform/ESP32/bluedroid",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/espressif__esp_matter/connectedhomeip/connectedhomeip/src/platform/ESP32/nimble",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/espressif__esp_matter/connectedhomeip/connectedhomeip/src/platform/ESP32/route_hook",
                 "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_eth/include",
@@ -370,6 +373,7 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
+                    "/workspaces/FinalYearProject/src",
                     "/workspaces/FinalYearProject/.pio/libdeps/esp32dev/PubSubClient/src",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/dio_qspi/include",
@@ -408,6 +412,7 @@
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_rom/esp32",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_common/include",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_system/include",
+                    "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_system/port/soc",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_system/port/include/private",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/xtensa/esp32/include",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/xtensa/include",
@@ -478,6 +483,7 @@
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_matter/data_model_provider",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_matter_bridge",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/espressif__esp_matter/connectedhomeip/connectedhomeip/src/platform/ESP32",
+                    "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/espressif__esp_matter/connectedhomeip/connectedhomeip/src/platform/ESP32/bluedroid",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/espressif__esp_matter/connectedhomeip/connectedhomeip/src/platform/ESP32/nimble",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/espressif__esp_matter/connectedhomeip/connectedhomeip/src/platform/ESP32/route_hook",
                     "/home/vscode/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_eth/include",

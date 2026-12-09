@@ -13,7 +13,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-MQTT_HOST = os.getenv("MQTT_HOST", "localhost")
+MQTT_HOST = os.getenv("10.147.165.207", "localhost")
 MQTT_PORT = int(os.getenv("MQTT_PORT", "1883"))
 
 LEDS = {"1": "LED 1", "2": "LED 2"}          # id -> display name

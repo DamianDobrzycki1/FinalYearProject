@@ -6,7 +6,7 @@
 
 const char* WIFI_SSID = "DamoDob";
 const char* WIFI_PASS = "Error303";
-const char* MQTT_HOST = "192.168.1.50";   // the Raspberry Pi's IP address
+const char* MQTT_HOST = "10.147.165.207";   // the Raspberry Pi's IP address
 const int   MQTT_PORT = 1883;
 
 const int   NUM_LEDS = 2;
