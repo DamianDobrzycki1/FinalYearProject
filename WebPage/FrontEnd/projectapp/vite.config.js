@@ -5,8 +5,9 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [react()],
   server:{
+    host: true,
     proxy: {
       "/api": "http://localhost:8000", //change to your backend's port
     }
-  }
-})
+  },
+});
