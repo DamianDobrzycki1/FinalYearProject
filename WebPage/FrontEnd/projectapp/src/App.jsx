@@ -95,7 +95,8 @@ export default function App() {
                   ? "Waiting for ESP32"
                   : on
                   ? "On, tap to turn off"
-                  : "Off, tap to turn on"}
+                  : "Off, tap to turn on"
+                }
               </small>
             </button>
           );
