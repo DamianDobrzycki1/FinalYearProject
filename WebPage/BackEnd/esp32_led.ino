@@ -3,6 +3,7 @@
 
 #include <WiFi.h>
 #include <PubSubClient.h>
+#include <Arduino.h>
 
 const char* WIFI_SSID = "DamoDob";
 const char* WIFI_PASS = "Error303";
@@ -36,6 +37,7 @@ void onMessage(char* topic, byte* payload, unsigned int len) {
     if (strcmp(topic, expected) == 0) {
       ledOn[i] = (msg == "ON");
       digitalWrite(LED_PINS[i], ledOn[i] ? HIGH : LOW);
+      Serial.printf("LED %s -> %s (GPIO %d)\n", LED_IDS[i], ledOn[i] ? "ON" : "OFF", LED_PINS[i]);
       publishState(i);   // confirm back to the Pi
     }
   }
