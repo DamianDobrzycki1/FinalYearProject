@@ -4,6 +4,7 @@ export default function App() {
   const [data, setData] = useState({ mqtt_connected: false, leds: [] });
   const [pending, setPending] = useState({}); // id -> "ON" | "OFF" we are waiting on
   const [error, setError] = useState("");
+  const [lastSent, setLastSent] = useState({});
 
   const clearPending = (id) =>
     setPending((p) => {
@@ -43,7 +44,9 @@ export default function App() {
   }, []);
 
   const toggle = async (led) => {
-    const turnOn = led.state !== "ON";
+    const current = led.state ?? lastSent[led.id];
+    const turnOn = current !== "ON";
+    setLastSent((s) => ({...s, [led.id]: turnOn ? "ON" : "OFF" }));
     setPending((p) => ({ ...p, [led.id]: turnOn ? "ON" : "OFF" }));
     try {
       const response = await fetch(`/api/leds/${led.id}`, {
