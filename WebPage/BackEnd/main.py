@@ -75,6 +75,6 @@ def set_led(led_id: str, cmd: LedCommand):
 
 
 # Serve the built React app (frontend/dist) from the same server.
-dist = Path(__file__).resolve().parent.parent / "frontend" / "dist"
+dist = Path(__file__).resolve().parent.parent / "FrontEnd" / "projectapp" / "dist"
 if dist.exists():
     app.mount("/", StaticFiles(directory=dist, html=True), name="web")
