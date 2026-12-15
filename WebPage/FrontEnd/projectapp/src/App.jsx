@@ -6,6 +6,7 @@ export default function App() {
   const [error, setError] = useState("");
   const [lastSent, setLastSent] = useState({});
 
+  // remove 1 LED from the pending map
   const clearPending = (id) =>
     setPending((p) => {
       const n = { ...p };
@@ -32,6 +33,7 @@ export default function App() {
           return next;
         });
       } catch {
+        // Network failure or invalid JSON
         if (alive) setError("Cannot reach the Pi.");
       }
     };
@@ -43,10 +45,12 @@ export default function App() {
     };
   }, []);
 
+  // Called when a LED button is clicked: Flips the LED's state
   const toggle = async (led) => {
     const current = led.state ?? lastSent[led.id];
     const turnOn = current !== "ON";
     setLastSent((s) => ({...s, [led.id]: turnOn ? "ON" : "OFF" }));
+    // Pending... so the buttom is disabled and shows "Sending to ESP32..."
     setPending((p) => ({ ...p, [led.id]: turnOn ? "ON" : "OFF" }));
     try {
       const response = await fetch(`/api/leds/${led.id}`, {
@@ -86,7 +90,7 @@ export default function App() {
               onClick={() => toggle(led)}
               disabled={!!waiting}
             >
-              <i />
+              <i />  {/* */}
               <strong>{led.name}</strong>
               <small>
                 {waiting
